@@ -7,9 +7,6 @@
 	call	  sub_dump_regs
 %endmacro
 
-
-;
-; usage: dump_mem label, start-address, # paragraphs
 %macro  dump_mem 3
 	push	 dword %1
 	push	 dword %2
